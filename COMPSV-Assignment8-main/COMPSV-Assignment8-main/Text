@@ -1,0 +1,3 @@
+A hash table the right structure for fast lookups, because it allows to convert a key into an array index immediately. It is faster than a list because it doesn't need to scan all elements.
+I handled collisions using separate chaining. I used different nodes that were linked to the array index. Adding new keys just update the node instead of creating a new one.
+An engineer might choose a hash table over a list or tree when he needs fast insertion and updates by key and the order of elements doesn’t matter. For example with large datasets when sorting or range queries aren’t required.
